@@ -31,9 +31,6 @@ pub fn parse_icrc1_transfer_response(response: Response) -> TransferResult {
         .decode(response.content_map)
         .unwrap();
     let result = Decode!(&result_bytes, TransferResult).unwrap();
-
-    println!("Result: {:?}", result);
-
     result
 }
 
